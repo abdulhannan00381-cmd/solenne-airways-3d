@@ -1,0 +1,19 @@
+node_modules/
+.next*/
+out/
+release/
+release.zip
+*.tsbuildinfo
+__pycache__/
+.env*
+.hostinger/
+
+# large or temporary build inputs, remade by the scripts in tools/
+tools/blender/_tmp/
+tools/sky/tiles/
+artifact/
+
+# local notes and reference pictures
+PROJECT_BRIEF.md
+docs/ref/
+public/3d/cmp/

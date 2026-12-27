@@ -1,0 +1,15 @@
+{
+  "about": "Shared measurements in metres. World axes (three.js): +x to the nose, +y up, +z right wing. Cabin floor is y=0, aircraft centre line z=0. Blender: X=x, Y=-z, Z=y.",
+  "fuselage": { "radius": 2.98, "centreY": 0.55, "innerRadius": 2.82, "nose": 36.0, "tail": -37.0, "cabinFront": 30.7, "cabinRear": -29.0 },
+  "cut": 1.72,
+  "windowPitch": 0.635, "windowY": 1.16,
+  "wing": { "rootLeadX": 10.8, "rootTrailX": -3.0, "span": 32.0, "tipLeadX": -10.2, "tipTrailX": -11.4 },
+  "engine": { "x": 9.2, "z": 9.6, "length": 6.4, "radius": 1.75 },
+  "zones": [
+    { "id": "biz", "from": 21.2, "to": 27.9 },
+    { "id": "prem", "from": 11.4, "to": 17.6 },
+    { "id": "eco1", "from": 6.3, "to": 10.6 },
+    { "id": "eco2", "from": -8.4, "to": 2.6 },
+    { "id": "eco3", "from": -21.8, "to": -10.4 }
+  ]
+}
